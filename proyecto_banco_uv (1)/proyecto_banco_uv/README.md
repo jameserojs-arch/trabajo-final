@@ -38,18 +38,6 @@ python3 main.py
 | 11 | Merge Sort → salida/clientes_ordenados.csv y salida/cuentas_por_saldo.csv |
 | 12 / 13 | Bonus: deposito/retiro e historial de movimientos |
 
-# Estructura
-
-proyecto_banco_uv/
-  README.md
-  main.py            # menu principal
-  repositorio.py     # acceso a SQLite
-  lista_doble.py     # Nodo y ListaDoble
-  busquedas.py       # lineal, binaria
-  merge_sort.py      # Merge Sort propio + exportacion CSV
-  db/crear_bd.py     # genera banco.db
-  sql/esquema.sql    # esquema (clientes, cuentas, movimientos)
-  salida/            # CSV generados
   informe.docx       # informe de analisis
 
 
